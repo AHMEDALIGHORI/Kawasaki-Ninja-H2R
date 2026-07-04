@@ -78,3 +78,14 @@ src/
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=111111&section=footer" alt="Footer Wave" />
 
 </div>
+
+
+## Suggested GitHub Topics
+
+~~~text
+react vite frontend web-app typescript tailwindcss
+~~~
+
+## License
+
+This project is available under the MIT License. See [LICENSE](LICENSE).
